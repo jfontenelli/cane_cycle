@@ -238,6 +238,16 @@ regenerated from the thresholds in its first cell.
 - **Spectral confusion:** different surface conditions can produce similar spectral responses, which may introduce ambiguity in the classification. For example, heavy straw removal may resemble field renovation, while partial cloud contamination or mixed pixels may affect the observed signal.
 - **Ratoon sequence depends on renovation detection:** the ratoon sequence can only be assigned once a renovation event is identified, because renovation resets the cycle back to Plant Cane. Since a sugarcane field may remain productive through more than six ratoon cycles before renovation, a sufficiently long satellite time series is required to capture at least one renovation event and reconstruct the sequence reliably.
 
+
+## Future Work
+
+A future extension of this project is to integrate satellite-derived phenological information with historical production and sugar quality data from sugar mills to train predictive models.
+
+The goal is to identify the optimal harvest window for each sugarcane field, maximizing sugar yield (tonnes of sugar per hectare) rather than cane yield alone.
+
+This approach could support data-driven harvest planning by accounting for crop development, biomass accumulation, and sugar accumulation throughout the production cycle.
+
+
 ## References
 
 - Embrapa. *Niveis de Manejo do ZARC*, DOC-454, 2023.
